@@ -1,0 +1,31 @@
+package com.example.user_management_api.model;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.Id;
+
+@Entity
+public class User {
+
+    @Id @GeneratedValue
+    private Long id;
+
+    private String username;
+    private String password;
+    private String profile_description;
+
+    public User(){};
+
+    public Long getId(){ return id; }
+    public void setId(Long id){ this.id = id; }
+
+    public String getUsername() { return username; }
+    public void setUsername(){ this.username = username; }
+
+    public String getPassword() { return password; }
+    public void setPassword(){ this.password = password; }
+
+    public String getProfile_description() { return profile_description; }
+    public void setProfile_description(){ this.profile_description = profile_description; }
+
+}
